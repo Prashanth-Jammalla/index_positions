@@ -1,0 +1,79 @@
+.container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 24px;
+}
+.brand{
+    font-weight:normal;
+    font-size:18px;
+    letter-spacing:2px;
+}
+.black{
+    background:black;
+    color:white;
+    padding:4px 8px;
+    margin-right:8px;
+}
+.menu span{
+    padding:8px 12px;
+    font-size:16px;
+    cursor:pointer;
+}
+.child{
+    position:absolute;
+    top:500px;
+    left:500px;
+    bottom:500px;
+    right:500px;
+
+}
+.singam{
+    font-size:50px;
+   color:white;
+}
+.singam1{
+    background:black;
+    color:white;
+    font-style: bold;
+    padding:4px 8px;
+}
+.Tiger{
+    height:auto;
+    width:auto;
+    display:grid;
+    grid-template-rows:repeat(auto-fit,minmax(200px,1fr));
+    row-gap:40px;
+}
+.Lion{
+    height:auto;
+    width:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+.Bihar{
+    overflow:hidden;
+    position:relative;
+    font-size:large;
+
+}
+.Vinay{
+    overflow:hidden;
+    position:relative;
+    font-size:large;
+}
+.Sri{
+    position:absolute;
+    top:0px;
+    background:black;
+    color:white;
+    padding:4px 8px;
+}
+.Srikanth{
+    position:absolute;
+    top:0px;
+    background:black;
+    color:white;
+    padding:4px 8px;
+}
